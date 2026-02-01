@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+.navbar{
+    display:  flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: burlywood;
+    height: 60px;
+}
+#poss{
+    position: relative;
+    top: 10px;
+    left: 30px;
+}
+.navlinksmain li{
+    display: inline;
+  
+}
+.navlinksmain li:hover{
+    text-decoration: underline;
+  
+}
+.navlinksmain{
+    display: flex;
+    column-gap: 10px;
+    padding: 8px;
+    padding-top: 6px;
+}
+#poss2{
+    position: relative;
+    top: 8px;
+}
+.navlinksmain a{
+    text-decoration: none;
+    color: black;
+}
+#bar{
+    padding-top: 8px;
+    display: none;
+}
+.sidebar{
+    height:100%;
+    width: 50%;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left:-50% ;
+    color: white;
+    transition: 1s;
+    z-index: 2;
+}
+.sidebar a{
+    color: aliceblue;
+    text-decoration: none;
+    margin-left: 20px;
+    margin-bottom: 50px;
+    padding-top: 15px;
+    display: block;
+}
+#cross{
+     position: absolute;
+     right: 10px;
+     top: 2px;
+    color: aliceblue;
+}
+.sidebar:hover{
+    cursor: pointer;
+}
+@media screen and (max-width:700px){
+.navlinksmain{
+    display:none;
+}    
+#bar{
+    display: block;
+}
+
+    
+}

@@ -1,0 +1,349 @@
+*{
+    padding: 0;
+    margin: 0;
+} 
+body
+{ 
+        font-family: "Poppins", system-ui;
+        font-weight: 500;
+        font-style: italic;        
+}
+.navbar
+{  
+    display: flex;
+    padding:10px ;
+    justify-content: space-between;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.navlinksmain li{
+
+    display: inline; 
+  
+    
+}
+.navlinksmain li:hover
+{
+    text-decoration: underline;
+}
+.navlinksmain{
+    display: flex;
+    padding: 8px;
+    column-gap: 10px;    
+}
+.navlinksmain a {
+    text-decoration: none;
+    color: black;
+}
+#bar{
+     padding-top: 8px;
+     display: none;
+}
+.sidebar
+{
+    height: 100%;
+    width: 50%;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: -50%;
+    color: white;
+    transition: 1s;
+    z-index: 2;
+}
+.sidebar a
+{   color: #F2F4F7;
+    margin-left: 20px;
+    margin-bottom: 50px;
+    padding-top: 15px;
+    display: block;
+    text-decoration: none;
+}
+.sidebar:hover{
+    cursor: pointer;
+}
+#cross
+{
+     position: absolute; 
+     right: 10px;
+     top: 2px;
+
+     
+}
+.header{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    z-index: 1;
+
+}
+.headerw
+{
+  position:relative;
+  top: 100px;
+
+}
+.headerbutton
+{
+    background-color: black;
+    color: white;
+    border-radius: 2px;
+    padding: 2px;
+    margin-left: 80px;
+}
+.container{
+    text-align: center;
+}
+.container1
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container2{
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.con2l
+{
+    background-color: #F2F4F7;
+    border-radius: 5px;
+    padding: 5px;
+
+}
+#one{
+    position: relative;
+    top: 30px;
+    left:3px ;
+}
+#two{
+    position: relative;
+    left:3px ;
+}
+.newArivals{
+    display: flex;
+    text-align: center;
+    flex-wrap: wrap;
+    padding: 10px;
+    position: relative;
+    top: 40px;
+}
+.newArivals div{
+    /* margin-top: 10px; */
+    flex-basis: 18%;
+    padding: 10px;
+    height: 230px;
+    width:200px;
+}
+.newArivals button{
+   background-color: #F2F4F7;
+   color:black;
+   padding: 15px;
+   border-radius: 10px;
+   position: relative;
+   bottom: 70px;
+}
+.mostwanted{
+    display: flex;
+    flex-wrap: wrap;
+    margin:10px ;
+    padding: 10px;
+    justify-content: space-between;
+    text-align: center;
+}
+.mostwanted div{
+    flex-basis: 18%;
+
+}
+.mostwanted button{
+    background-color: #F2F4F7;
+    color:black;
+    padding: 15px;
+    border-radius: 10px;
+    position: relative;
+    bottom: 70px;
+}
+.letterdiv{
+    text-align: center;
+    position: relative;
+    bottom:35px;
+}
+.search input{
+    width: 80%;
+    height: 30px;
+    border-color:black ;
+    border-width: 2px;
+    border-style: solid;
+    font-size: 15px;
+}
+.search input:focus{
+    border: none;
+}
+.sbutton button {
+    background-color: black;
+    color: #F2F4F7;
+    padding: 6px;
+    margin-top: 5px;
+}
+.joinlr h3{
+    position: relative;
+    bottom: 9px;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 30px;
+
+}
+.newsearch{
+    padding: 30px;
+    text-align: center;
+
+}
+.newsearch input{
+    border: none;
+    width: 80%;
+    border: solid 3px black;
+    height: 30px;
+    border-radius: 8px;
+}
+#mg{
+    position: relative;
+    right: 30px;
+}
+.newsearch input::placeholder{
+    padding: 8px;
+}
+.productsection{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+    text-align: center;
+    
+    
+}
+.productsection div{
+    flex-basis: 25%;
+    margin-bottom: 5px;
+   
+}
+.contactheader{
+    
+    color:black;
+    padding: 40px;
+}
+.contactheader {
+    width: 40%;
+    
+}
+.fform td{
+     font-size: 30px;
+    position: relative;
+    left: 100px;
+    top: 30px;
+}
+.fform{
+    
+   width: 750px;
+   
+} 
+#wholecontact{
+    background-color: aqua;
+    height: 700px;
+}   
+.fform input{
+    padding: 20px;
+    width: 500px;
+    height: 10px;
+    margin: 10px;
+    background-color: #F2F4F7;
+    font-size: 20px;
+
+}
+ 
+.fform textarea{
+    padding: 30px;
+    width: 500px;
+    margin: 10px;
+    height: 70px;
+    background-color: #F2F4F7;
+    font-size: 20px;
+}
+.fform table{
+    position: relative;
+    right: 70px;
+}
+.name{
+    border: 2px black solid;
+}
+.fform textarea{
+    border: 2px black solid;
+}
+#send button{
+    color: black;
+    background-color: red;
+    position: relative;
+    top:30px;
+    left: 150px;
+    padding: 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    width: 200px;
+}
+#imagec img{
+    position: relative;
+    left: 750px;
+    bottom: 450px;
+}
+#imagec i{
+    position: absolute;
+    top: 550px;
+    left: 310px;
+}
+#icon1{
+    position: relative;
+    right: 50px;
+}
+#icon2{
+    position: relative;
+    right: 50px;
+}
+.footerr{
+    
+        background-color: black;
+        color: white;
+        padding: 30px;
+    
+}
+ 
+@media screen and (max-width:700px) {
+    .navlinksmain{
+        display: none;
+    }
+    #bar{
+        display: block;
+    }
+    .headeri{
+        display: none;
+    }
+    .container2{
+    
+        flex-direction: column;
+    }
+    .headerw{
+        position: absolute;
+        top: 50px;
+    }
+    .fform input{
+        width: 300px;
+    }
+    .fform textarea{
+        width: 280px;
+    }
+    
+}
+ 
